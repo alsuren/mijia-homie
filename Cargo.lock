@@ -399,7 +399,7 @@ dependencies = [
  "log",
  "serde",
  "serde-xml-rs",
- "thiserror 2.0.25",
+ "thiserror 2.0.27",
  "tokio",
  "uuid",
 ]
@@ -423,7 +423,7 @@ dependencies = [
  "log",
  "num_enum",
  "pretty_env_logger",
- "thiserror 2.0.25",
+ "thiserror 2.0.27",
  "tokio",
  "uuid",
 ]
@@ -1094,7 +1094,7 @@ dependencies = [
  "rumqttc",
  "rumqttd",
  "rumqttlog",
- "thiserror 2.0.25",
+ "thiserror 2.0.27",
  "tokio",
 ]
 
@@ -1110,7 +1110,7 @@ dependencies = [
  "pretty_env_logger",
  "rand 0.10.5",
  "rumqttc",
- "thiserror 2.0.25",
+ "thiserror 2.0.27",
  "tokio",
 ]
 
@@ -1745,7 +1745,7 @@ dependencies = [
  "futures",
  "log",
  "pretty_env_logger",
- "thiserror 2.0.25",
+ "thiserror 2.0.27",
  "tokio",
  "tokio-stream",
  "uuid",
@@ -2014,7 +2014,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "21e0a3a33733faeaf8651dfee72dd0f388f0c8e5ad496a3478fa5a922f49cfa8"
 dependencies = [
  "memchr",
- "thiserror 2.0.25",
+ "thiserror 2.0.27",
  "ucd-trie",
 ]
 
@@ -2185,7 +2185,7 @@ dependencies = [
  "rustc-hash",
  "rustls 0.23.49",
  "socket2 0.6.3",
- "thiserror 2.0.25",
+ "thiserror 2.0.27",
  "tokio",
  "tracing",
  "web-time",
@@ -2206,7 +2206,7 @@ dependencies = [
  "rustls 0.23.49",
  "rustls-pki-types",
  "slab",
- "thiserror 2.0.25",
+ "thiserror 2.0.27",
  "tinyvec",
  "tracing",
  "web-time",
@@ -2461,7 +2461,7 @@ dependencies = [
  "rustls-native-certs",
  "rustls-pemfile",
  "rustls-webpki 0.102.8",
- "thiserror 2.0.25",
+ "thiserror 2.0.27",
  "tokio",
  "tokio-rustls 0.26.2",
  "tokio-stream",
@@ -2730,7 +2730,7 @@ checksum = "cc2215ce3e6a77550b80a1c37251b7d294febaf42e36e21b7b411e0bf54d540d"
 dependencies = [
  "log",
  "serde",
- "thiserror 2.0.25",
+ "thiserror 2.0.27",
  "xml",
 ]
 
@@ -3004,11 +3004,11 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.25"
+version = "2.0.27"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "42bb9719759669f24337b13e09da6726d9cf6c1528d801f7a751f62760f25107"
+checksum = "ea02127266918ef4da7ab8c4599b7fbd21e7bc6627fc2454b9834b3a17cfb7c6"
 dependencies = [
- "thiserror-impl 2.0.25",
+ "thiserror-impl 2.0.27",
 ]
 
 [[package]]
@@ -3024,13 +3024,14 @@ dependencies = [
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.25"
+version = "2.0.27"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ed5b08946cafb02db38585bb7ef0bc58b735a1ae0eff9a12e13e67ed3f10fe98"
+checksum = "8affb847cf9e2042115052c2c7103652ebffd3a83225849e2434b0266e7a0e1f"
 dependencies = [
  "proc-macro2",
  "quote",
  "syn 3.0.1",
+ "unicode-ident",
 ]
 
 [[package]]
